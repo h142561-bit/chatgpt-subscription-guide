@@ -96,6 +96,7 @@ ChatGPT Plus 使用 Stripe 作为支付渠道，
 
 了解更多：
 https://gpt211.com
+https://gpt288.com
 
 
 # 三、常见支付错误排查
